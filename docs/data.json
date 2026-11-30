@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T20:16:41.399556Z",
+  "generated_at": "2026-11-30T07:31:45.047769Z",
   "sources": {
     "allevents.in": {
-      "last_success": "2026-11-29T20:16:07.496052Z",
+      "last_success": "2026-11-30T07:31:12.839950Z",
       "event_count": 159,
       "status": "ok"
     },
@@ -17,274 +17,13 @@
   ],
   "events": [
     {
-      "name": "BEEDI Ft. Munawar Faruqui",
-      "date": "2026-11-28",
-      "city": "Mumbai",
-      "venue": "Sophia Bhabha Auditorium: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/beedi-ft-munawar-faruqui/3900030456403215"
-    },
-    {
-      "name": "WEDDING BOULEVARD | MUMBAI",
-      "date": "2026-11-28",
-      "city": "Mumbai",
-      "venue": "JW Marriott Mumbai Juhu",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/wedding-boulevard-mumbai/200030969543652"
-    },
-    {
-      "name": "KOTI 50: The Biggest Live Concert in Hyderabad",
-      "date": "2026-11-28",
+      "name": "Dance Class",
+      "date": "2026-11-30",
       "city": "Hyderabad",
-      "venue": "Boulder Hills: Hyderabad",
+      "venue": "The Little Gym",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/koti-50-the-biggest-live-concert-in-hyderabad/3900030977254557"
-    },
-    {
-      "name": "AI FinOps: Managing LLM, GPU and Agentic AI Costs",
-      "date": "2026-11-28",
-      "city": "Hyderabad",
-      "venue": "NP Venue - Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/ai-finops-managing-llm-gpu-and-agentic-ai-costs/100002003559273722"
-    },
-    {
-      "name": "SUR &amp; SPEAKERS SATURDAY FT.CODEONE",
-      "date": "2026-11-28",
-      "city": "Hyderabad",
-      "venue": "TOS Club and Lounge: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/sur-and-speakers-saturday-ftcodeone/3900031131662448"
-    },
-    {
-      "name": "TAMIL 360 Degree - THE BOILER ROOM EXPERIENCE",
-      "date": "2026-11-28",
-      "city": "Chennai",
-      "venue": "The Westin Chennai, Velachery: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/tamil-360-degree-the-boiler-room-experience/3900031131886020"
-    },
-    {
-      "name": "Rustomjee presents SoundRise at the Park | Cooperage Garden 9:30am",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "Cooperage Bandstand Garden",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/rustomjee-presents-soundrise-at-the-park-cooperage-garden-9-30am-tickets/80002904371426"
-    },
-    {
-      "name": "Cassettes and CDs Nostalgia By - Avinash Gupta",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "DOME, SVP Stadium: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/cassettes-and-cds-nostalgia-by-avinash-gupta/3900030975519212"
-    },
-    {
-      "name": "TOM &amp; JERRY",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "Royal Opera House Theatre: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/tom-and-jerry/3900030973822928"
-    },
-    {
-      "name": "Patra Patri",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "St. Andrews Auditorium: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/patra-patri/3900030975603105"
-    },
-    {
-      "name": "SCC Gourmet Cinema - F.R.I.E.N.D.S",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "Qey - Lower Parel: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/scc-gourmet-cinema-friends/3900031072806944"
-    },
-    {
-      "name": "SUNDAY, BUT MAKE IT UNFORGETTABLE! ft. ANISH",
-      "date": "2026-11-29",
-      "city": "Mumbai",
-      "venue": "Bora Bora: Juhu",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/sunday-but-make-it-unforgettable-ft-anish/3900031075428520"
-    },
-    {
-      "name": "TEACHER'S OPEN COMEDY FESTIVAL - HYDERABAD",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "K Convention: Hyderabad",
-      "cat": "comedy",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/teachers-open-comedy-festival-hyderabad/3900030977253427"
-    },
-    {
-      "name": "Rajat Chauhan Live",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "The Comedy Theatre: Hyderabad.",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/rajat-chauhan-live/3900030940334414"
-    },
-    {
-      "name": "Dear Jim Carrey",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "KLN Prasad Auditorium - FTCCI: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/dear-jim-carrey/3900031096727017"
-    },
-    {
-      "name": "Don't Give Your Best by Rahul Subramanian",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "Shilpakala Vedika: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/dont-give-your-best-by-rahul-subramanian/3900030683778035"
-    },
-    {
-      "name": "SwaRagam Sing Along Edition 19",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "TapStreet Brews: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/swaragam-sing-along-edition-19/3900031117153740"
-    },
-    {
-      "name": "SUNDAY SAFARI FT. DJ AKHIL",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "TOS Club and Lounge: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/sunday-safari-ft-dj-akhil/3900031131638338"
-    },
-    {
-      "name": "SUNDAY - BOLLYWOOD AFFAIR",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "Alley 91 Bowling Bar: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/sunday-bollywood-affair/3900031117110713"
-    },
-    {
-      "name": "Dhun The Band",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "Hard Rock Cafe Hitech City: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/dhun-the-band/3900030997443603"
-    },
-    {
-      "name": "TVS ARE GP Season 3",
-      "date": "2026-11-29",
-      "city": "Hyderabad",
-      "venue": "Hasten Go-Karting",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/tvs-are-gp-season-3/4100031023897511"
-    },
-    {
-      "name": "DILJIT DOSHANJ  BANGLORE TOUR",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "banglore,Karnataka",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/diljit-doshanj-banglore-tour/200031129990545"
-    },
-    {
-      "name": "SPB CHARAN presents 25 STARS 25 SONGS",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Valluvar Kottam: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/spb-charan-presents-25-stars-25-songs/3900030960437109"
-    },
-    {
-      "name": "Tamil Music Concert | SPB Charan | SPB Musical Tribute",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Valluvar Kottam: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/tamil-music-concert-spb-charan-spb-musical-tribute/80006064274639"
-    },
-    {
-      "name": "Citi NCPA Aadi Anant: Kashmir to Kanyakumari",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Music Academy: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/citi-ncpa-aadi-anant-kashmir-to-kanyakumari/3900030977387644"
-    },
-    {
-      "name": "Musical Express Lakshman sruthi",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Raja Annamalai Mandram: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/musical-express-lakshman-sruthi/3900030965635112"
-    },
-    {
-      "name": "Chennai KIDS Walkathon",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Orchids The International School Perungudi, Pillaiyar Koil Street, MCN Nagar Extension, Thoraipakkam, Chennai, Tamil Nadu, India",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/chennai-kids-walkathon-tickets/80008386645825"
-    },
-    {
-      "name": "Decathlon Nolambur State Level Inter School Competition 2026",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Decathlon",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/decathlon-nolambur-state-level-inter-school-competition-2026-tickets/80001680019450"
-    },
-    {
-      "name": "Day Out @ Ornamental Fish Trade centre Padi",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "OTC near Padi Bridge",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/day-out-ornamental-fish-trade-centre-padi-tickets/80003474309215"
-    },
-    {
-      "name": "Screening of Qatar Grand Prix 2026 at Cafe La Mirajh, Anna Nagar",
-      "date": "2026-11-29",
-      "city": "Chennai",
-      "venue": "Cafe la Mirajh",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/screening-of-qatar-grand-prix-2026-at-cafe-la-mirajh-anna-nagar/4100031144339029"
+      "source_url": "https://allevents.in/hyderabad/dance-class/4100031143424826"
     },
     {
       "name": "Shri Kaal Bhairav Janmotsav &amp; Bhairav Ashtami Mahotsav 2026",
@@ -305,6 +44,15 @@
       "source_url": "https://allevents.in/bengaluru/turing-in-bengaluru-india-at-the-ai-frontier/4700031086732622"
     },
     {
+      "name": "Vrushakarma Pre Release Event",
+      "date": "2026-12-02",
+      "city": "Hyderabad",
+      "venue": "Shilpakala vedika, Hitech City Road, Jubilee Enclave, HITEC City, Hyderabad, Telangana, India",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/vrushakarma-pre-release-event/100002005587241428"
+    },
+    {
       "name": "International Exhibition &amp; Conference on Pulp, Paper &amp; Allied Industries",
       "date": "2026-12-02",
       "city": "Chennai",
@@ -314,13 +62,13 @@
       "source_url": "https://allevents.in/chennai/international-exhibition-and-conference-on-pulp-paper-and-allied-industries/3700030942329915"
     },
     {
-      "name": "UpperCrust Food &amp; Wine Show",
+      "name": "Aunusthan",
       "date": "2026-12-03",
       "city": "Mumbai",
-      "venue": "World Trade Centre",
-      "cat": "festival",
+      "venue": "The Studio Theatre, NMACC",
+      "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/uppercrust-food-and-wine-show/3700030946746342"
+      "source_url": "https://allevents.in/mumbai/aunusthan/3900031002823830"
     },
     {
       "name": "Industrial Pumps and Valves 2026",
@@ -332,15 +80,6 @@
       "source_url": "https://allevents.in/hyderabad/industrial-pumps-and-valves-2026/100001989889217215"
     },
     {
-      "name": "QonfX: Invite-only Conference for QA &amp; Tech Leaders | Hyderabad",
-      "date": "2026-12-03",
-      "city": "Hyderabad",
-      "venue": "Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/qonfx-invite-only-conference-for-qa-and-tech-leaders-hyderabad/4700031097289806"
-    },
-    {
       "name": "The Lil Flea 2026",
       "date": "2026-12-04",
       "city": "Mumbai",
@@ -350,31 +89,13 @@
       "source_url": "https://allevents.in/mumbai/the-lil-flea-2026/4100030969461009"
     },
     {
-      "name": "BOLLYWOOD BEATS, BUT MAKE IT A FUSION!",
+      "name": "Ek Akela Iss Sheher Mein",
       "date": "2026-12-04",
       "city": "Mumbai",
-      "venue": "TAP Resto Bar, Andheri West: Mumbai",
+      "venue": "Experimental Theatre: NCPA.",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/bollywood-beats-but-make-it-a-fusion/3900031141127134"
-    },
-    {
-      "name": "&quot;DIL PUKARE &quot; BY BINU NAIR ( The Rafi Foundation )",
-      "date": "2026-12-04",
-      "city": "Mumbai",
-      "venue": "Borivali Prabodhan Thackeray Natragruha",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/dil-pukare-by-binu-nair-the-rafi-foundation/200031088217441"
-    },
-    {
-      "name": "Besharam World Tour 2026-27",
-      "date": "2026-12-04",
-      "city": "Mumbai",
-      "venue": "Alta Stella",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/besharam-world-tour-2026-27/4100031057009752"
+      "source_url": "https://allevents.in/mumbai/ek-akela-iss-sheher-mein/3900030975183559"
     },
     {
       "name": "Ram Miryala Live Music",
@@ -413,15 +134,6 @@
       "source_url": "https://allevents.in/chennai/bni-chennai-cbd-a-mega-business-owners-expo-2026/200031066771317"
     },
     {
-      "name": "urban atelier summit Chennai",
-      "date": "2026-12-04",
-      "city": "Chennai",
-      "venue": "Taj Wellington Mews, Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/urban-atelier-summit-chennai/200031002323512"
-    },
-    {
       "name": "Yuvan Shankar Raja in Bengaluru",
       "date": "2026-12-05",
       "city": "Bangalore",
@@ -449,15 +161,6 @@
       "source_url": "https://allevents.in/bangalore/vijay-prakash-voice-of-the-nation/3900030978187115"
     },
     {
-      "name": "Amit Kumar Live in Mulund",
-      "date": "2026-12-05",
-      "city": "Mumbai",
-      "venue": "Mahakavi Kalidas Natyamandir: Mulund",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/amit-kumar-live-in-mulund/3900030975189349"
-    },
-    {
       "name": "Red Bull Symphonic with Sunidhi Chauhan",
       "date": "2026-12-05",
       "city": "Mumbai",
@@ -467,13 +170,13 @@
       "source_url": "https://allevents.in/mumbai/red-bull-symphonic-with-sunidhi-chauhan/4100030640857658"
     },
     {
-      "name": "Ank Presents its 50th Year production VEERA RANI ABBAKKA",
+      "name": "Amit Kumar Live in Mulund",
       "date": "2026-12-05",
       "city": "Mumbai",
-      "venue": "NCPA Mumbai",
+      "venue": "Mahakavi Kalidas Natyamandir: Mulund",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/ank-presents-its-50th-year-production-veera-rani-abbakka/200031018162929"
+      "source_url": "https://allevents.in/mumbai/amit-kumar-live-in-mulund/3900030975189349"
     },
     {
       "name": "Personal Finance &amp; Wealth Creation Masterclass for Working Professionals",
@@ -494,6 +197,15 @@
       "source_url": "https://allevents.in/mumbai/qs-discover-mba-fair-in-mumbai/100001998731112562"
     },
     {
+      "name": "YOU ME and A CHRISTMAS TREE 3.0",
+      "date": "2026-12-05",
+      "city": "Mumbai",
+      "venue": "St. Andrews Auditorium: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/you-me-and-a-christmas-tree-30/3900031030120800"
+    },
+    {
       "name": "Road To Lolla India Presents Fish56Octagon",
       "date": "2026-12-05",
       "city": "Hyderabad",
@@ -510,6 +222,33 @@
       "cat": "comedy",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/aakash-mehta-the-wedding-show-stand-up-comedy/3900030734166704"
+    },
+    {
+      "name": "Thinking &amp; Doing - Joel Dsouza",
+      "date": "2026-12-05",
+      "city": "Hyderabad",
+      "venue": "The Comedy Theatre: Hyderabad.",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/thinking-and-doing-joel-dsouza/3900030701451207"
+    },
+    {
+      "name": "Electrical Installations and Safety Aspects",
+      "date": "2026-12-05",
+      "city": "Hyderabad",
+      "venue": "Radisson Blu Plaza Hotel Hyderabad Banjara Hills, Road Number 6, Green Valley, Banjara Hills, Hyderabad, Telangana, India",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/electrical-installations-and-safety-aspects-tickets/80001161221449"
+    },
+    {
+      "name": "Jaam Rathiri : Chapter 3",
+      "date": "2026-12-05",
+      "city": "Hyderabad",
+      "venue": "The Tree Stories Cafe and Restaurant: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/jaam-rathiri-chapter-3/3900031141198609"
     },
     {
       "name": "EXTRA ORDINARY - Standup Comedy Ft. MANOJ PRABAKAR",
@@ -539,22 +278,22 @@
       "source_url": "https://allevents.in/chennai/y2k-pop-queens-singalong/3900031151190041"
     },
     {
-      "name": "Personal Branding Summit for Business Owners &amp; Professionals",
+      "name": "India ka future Champion Round - 1 Chennai",
       "date": "2026-12-05",
       "city": "Chennai",
-      "venue": "Madras Management Association",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/personal-branding-summit-for-business-owners-and-professionals/200031098588348"
-    },
-    {
-      "name": "Tribal Sacrament IV",
-      "date": "2026-12-06",
-      "city": "Bangalore",
-      "venue": "The Beer Caf\u00e9",
+      "venue": "Madras International Circuit: Chennai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/tribal-sacrament-iv-tickets/80008473959759"
+      "source_url": "https://allevents.in/chennai/india-ka-future-champion-round-1-chennai/3900031085989529"
+    },
+    {
+      "name": "Prime Engage Jr. Chess Championship, Chennai",
+      "date": "2026-12-05",
+      "city": "Chennai",
+      "venue": "Hall of Chess",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/prime-engage-jr-chess-championship-chennai/4100031144336201"
     },
     {
       "name": "Global STEM Education Expo 2026 - Bengaluru",
@@ -566,22 +305,40 @@
       "source_url": "https://allevents.in/bengaluru/global-stem-education-expo-2026-bengaluru/100002003397758626"
     },
     {
-      "name": "La La Land Season 9 - A Experiential Flea",
+      "name": "Aamne Saamne - Marathi Play",
       "date": "2026-12-06",
-      "city": "Hyderabad",
-      "venue": "HITEX Exhibition Center: Hyderabad",
+      "city": "Mumbai",
+      "venue": "Ravindra Natya Mandir: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/la-la-land-season-9-a-experiential-flea/3900031023531128"
+      "source_url": "https://allevents.in/mumbai/aamne-saamne-marathi-play/3900031143231313"
     },
     {
-      "name": "CHILDREN DAY CELEBRATION DRAWING COMPETITION",
+      "name": "SHIAMAK'S Winter Funk 2026",
       "date": "2026-12-06",
-      "city": "Chennai",
-      "venue": "Decathlon Sports - OMR Perungudi",
+      "city": "Mumbai",
+      "venue": "St. Andrews Auditorium: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/children-day-celebration-drawing-competition-tickets/80003845005843"
+      "source_url": "https://allevents.in/mumbai/shiamaks-winter-funk-2026/3900031078531557"
+    },
+    {
+      "name": "Paws At The Pier - Christmas Carnival",
+      "date": "2026-12-06",
+      "city": "Mumbai",
+      "venue": "The Ballard Pier Downtown Experience Centre:Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/paws-at-the-pier-christmas-carnival/3900031046067711"
+    },
+    {
+      "name": "Marham Poetry and Music",
+      "date": "2026-12-06",
+      "city": "Hyderabad",
+      "venue": "Cess Auditorium: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/marham-poetry-and-music/3900030984214418"
     },
     {
       "name": "Lakshman Sruthi (Isaiyum Naniyum Padalkal)",
@@ -602,13 +359,22 @@
       "source_url": "https://allevents.in/chennai/chennai-malayalis-xmas-jamming/3900031057678102"
     },
     {
-      "name": "International Conference on Advancements in Education Research &amp; Developmen",
+      "name": "Medicall Mumbai",
       "date": "2026-12-07",
-      "city": "Chennai",
-      "venue": "Park Hyatt Chennai",
-      "cat": "education",
+      "city": "Mumbai",
+      "venue": "NESCO Hall 4",
+      "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/international-conference-on-advancements-in-education-research-and-developmen/100001990840707147"
+      "source_url": "https://allevents.in/mumbai/medicall-mumbai/3700031005431800"
+    },
+    {
+      "name": "Flower show banglore 2026",
+      "date": "2026-12-08",
+      "city": "Bangalore",
+      "venue": "Cubbon Park, Bangalore",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/bangalore/flower-show-banglore-2026/200031141877410"
     },
     {
       "name": "Fred again.. in Mumbai",
@@ -638,15 +404,6 @@
       "source_url": "https://allevents.in/mumbai/wofx-world-furniture-expo/80006619544993"
     },
     {
-      "name": "Kia Tennis Premier League Season 8 - Day 1",
-      "date": "2026-12-08",
-      "city": "Hyderabad",
-      "venue": "LB Tennis Stadium: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/kia-tennis-premier-league-season-8-day-1/3900031083154903"
-    },
-    {
       "name": "Global Solar Expo Chennai",
       "date": "2026-12-08",
       "city": "Chennai",
@@ -654,6 +411,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/global-solar-expo-chennai/3700031054324344"
+    },
+    {
+      "name": "QS Discover &amp; Connect Master's Fair in Bangalore",
+      "date": "2026-12-09",
+      "city": "Bengaluru",
+      "venue": "JW Marriott Hotel Bengaluru",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/bengaluru/qs-discover-and-connect-masters-fair-in-bangalore/100001998741080376"
     },
     {
       "name": "Duos ft. Kenny Sebastian &amp; Niveditha Prakasam: KCC",
@@ -665,24 +431,6 @@
       "source_url": "https://allevents.in/mumbai/duos-ft-kenny-sebastian-and-niveditha-prakasam-kcc/3900031102239846"
     },
     {
-      "name": "Cosmoprof India",
-      "date": "2026-12-09",
-      "city": "Mumbai",
-      "venue": "Jio World Convention Centre",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/cosmoprof-india/3700031053053906"
-    },
-    {
-      "name": "Bandhani SALE | Hyderabad",
-      "date": "2026-12-09",
-      "city": "Hyderabad",
-      "venue": "Labels The Popup Space",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/bandhani-sale-hyderabad/200031089898832"
-    },
-    {
       "name": "GoSwadeshi by GoCoop, Hyderabad, Kalinga Cultural Centre",
       "date": "2026-12-09",
       "city": "Hyderabad",
@@ -690,6 +438,24 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/goswadeshi-by-gocoop-hyderabad-kalinga-cultural-centre/200031095834037"
+    },
+    {
+      "name": "TTE Business Meet | B2B Networking | Founders &amp; Startups",
+      "date": "2026-12-09",
+      "city": "Chennai",
+      "venue": "Bloom Hub | Guindy",
+      "cat": "corporate",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/tte-business-meet-b2b-networking-founders-and-startups/100002004941322467"
+    },
+    {
+      "name": "Thespo 28: AADA AADA LAKHAV HAI",
+      "date": "2026-12-10",
+      "city": "Mumbai",
+      "venue": "Prithvi Theatre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/thespo-28-aada-aada-lakhav-hai/3900031089980001"
     },
     {
       "name": "QS Discover Master's Fair in Chennai",
@@ -737,15 +503,6 @@
       "source_url": "https://allevents.in/mumbai/duos-ft-kenny-sebastian-and-tarang-hardikar-kcc/3900031058814319"
     },
     {
-      "name": "THUMKAS MEET DROP BEATS! SUMIT'S BOLLYFUSION",
-      "date": "2026-12-11",
-      "city": "Mumbai",
-      "venue": "TAP Resto And Bar : Worli",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/thumkas-meet-drop-beats-sumits-bollyfusion/3900031088487013"
-    },
-    {
       "name": "Hyderabad Comic Con 2026",
       "date": "2026-12-11",
       "city": "Hyderabad",
@@ -762,6 +519,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/ad-design-show-2026-hyderabad/3900030021253400"
+    },
+    {
+      "name": "Niraval Live",
+      "date": "2026-12-11",
+      "city": "Hyderabad",
+      "venue": "Heart Cup Coffee: Gachibowli",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/niraval-live/3900031098852450"
     },
     {
       "name": "Fred again.. in Bengaluru",
@@ -818,15 +584,6 @@
       "source_url": "https://allevents.in/mumbai/sonuverse-sonu-nigam-live-in-mumbai/4100030969461211"
     },
     {
-      "name": "Citi NCPA Aadi Anant: The Violin Trio",
-      "date": "2026-12-12",
-      "city": "Mumbai",
-      "venue": "Jamshed Bhabha Theatre: NCPA.",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/citi-ncpa-aadi-anant-the-violin-trio/3900031082607521"
-    },
-    {
       "name": "Papon Live In Concert",
       "date": "2026-12-12",
       "city": "Mumbai",
@@ -834,6 +591,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/papon-live-in-concert/4100030977913511"
+    },
+    {
+      "name": "Citi NCPA Aadi Anant: The Violin Trio",
+      "date": "2026-12-12",
+      "city": "Mumbai",
+      "venue": "Jamshed Bhabha Theatre: NCPA.",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/citi-ncpa-aadi-anant-the-violin-trio/3900031082607521"
     },
     {
       "name": "Hahakaar - A FilterCopy Comedy Festival",
@@ -845,22 +611,31 @@
       "source_url": "https://allevents.in/mumbai/hahakaar-a-filtercopy-comedy-festival/4100030761166342"
     },
     {
-      "name": "aRANYA's JO DOOBA SO PAAR",
+      "name": "KIDZWORLD EXPO - SOUTH MUMBAI",
       "date": "2026-12-12",
       "city": "Mumbai",
-      "venue": "Prithvi Theatre",
+      "venue": "World Trade Center: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/aranyas-jo-dooba-so-paar/3900031041036655"
+      "source_url": "https://allevents.in/mumbai/kidzworld-expo-south-mumbai/3900030692884847"
     },
     {
-      "name": "Animal - Marathi Play",
+      "name": "Anime Multiverse : Cosplay Edition Season 2",
       "date": "2026-12-12",
       "city": "Mumbai",
-      "venue": "Mahakavi Kalidas Natyamandir: Mulund",
+      "venue": "Venue To Be Announced: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/animal-marathi-play/3900031079956502"
+      "source_url": "https://allevents.in/mumbai/anime-multiverse-cosplay-edition-season-2/3900030148335023"
+    },
+    {
+      "name": "Hrudaylatasha",
+      "date": "2026-12-12",
+      "city": "Mumbai",
+      "venue": "Prabodhankar Thackeray Audi: Borivali(W)",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/hrudaylatasha/3900030974966707"
     },
     {
       "name": "BIG TV FOLK NIGHT",
@@ -881,15 +656,6 @@
       "source_url": "https://allevents.in/hyderabad/taylor-swifts-the-eras-night-30/3900030942337301"
     },
     {
-      "name": "Collection ft. Root Three Five",
-      "date": "2026-12-12",
-      "city": "Hyderabad",
-      "venue": "Hard Rock Cafe Hitech City: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/collection-ft-root-three-five/3900031160668932"
-    },
-    {
       "name": "Godawan Durbar Evenings - Orchestral Qawwali Project",
       "date": "2026-12-12",
       "city": "Hyderabad",
@@ -899,6 +665,24 @@
       "source_url": "https://allevents.in/hyderabad/godawan-durbar-evenings-orchestral-qawwali-project/4100030734445911"
     },
     {
+      "name": "Jam2Gather Bollywood Jamming Lake Shore Hyderabad",
+      "date": "2026-12-12",
+      "city": "Hyderabad",
+      "venue": "Lake Shore Mall: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/jam2gather-bollywood-jamming-lake-shore-hyderabad/3900031169416316"
+    },
+    {
+      "name": "Pomegranate: Stand up Comedy by Ashutosh Jamadagni",
+      "date": "2026-12-12",
+      "city": "Hyderabad",
+      "venue": "The Street Comedy Club: Hyderabad",
+      "cat": "comedy",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/pomegranate-stand-up-comedy-by-ashutosh-jamadagni/3900030977289223"
+    },
+    {
       "name": "Global Guitar Gita 2026",
       "date": "2026-12-12",
       "city": "Hyderabad",
@@ -906,6 +690,24 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/global-guitar-gita-2026/3900031057401600"
+    },
+    {
+      "name": "Jingleverse Carnival",
+      "date": "2026-12-12",
+      "city": "Hyderabad",
+      "venue": "T - Works: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/jingleverse-carnival/3900031065188211"
+    },
+    {
+      "name": "Love Decoded\u201926",
+      "date": "2026-12-12",
+      "city": "Hyderabad",
+      "venue": "RNR auditorium",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/love-decoded26/200031122646356"
     },
     {
       "name": "THALAIVAR THIRUVIZHA",
@@ -926,6 +728,15 @@
       "source_url": "https://allevents.in/chennai/pawgas-christmas-ornament-painting-with-puppies/4100031144340648"
     },
     {
+      "name": "MSME Business Networking | Chennai | 12 December 2026",
+      "date": "2026-12-12",
+      "city": "Chennai",
+      "venue": "Annular Technologies",
+      "cat": "corporate",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/msme-business-networking-chennai-12-december-2026-tickets/80001243800908"
+    },
+    {
       "name": "Times Internet Bengaluru Marathon 2026",
       "date": "2026-12-13",
       "city": "Bangalore",
@@ -933,15 +744,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/bangalore/times-internet-bengaluru-marathon-2026/200030436616504"
-    },
-    {
-      "name": "Duos ft. Kenny Sebastian &amp; Prashasti Singh: KCC",
-      "date": "2026-12-13",
-      "city": "Mumbai",
-      "venue": "Khar Comedy Club: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/duos-ft-kenny-sebastian-and-prashasti-singh-kcc/3900031053916327"
     },
     {
       "name": "Darshan Raval's Love Letters India Tour",
@@ -953,13 +755,40 @@
       "source_url": "https://allevents.in/mumbai/darshan-ravals-love-letters-india-tour/4100030647862844"
     },
     {
-      "name": "Godawan Durbar Evenings - Orchestral Qawwali Project",
+      "name": "Duos ft. Kenny Sebastian &amp; Prashasti Singh: KCC",
       "date": "2026-12-13",
       "city": "Mumbai",
-      "venue": "Jw Marriott Sahar",
+      "venue": "Khar Comedy Club: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/godawan-durbar-evenings-orchestral-qawwali-project/4100030662309815"
+      "source_url": "https://allevents.in/mumbai/duos-ft-kenny-sebastian-and-prashasti-singh-kcc/3900031053916327"
+    },
+    {
+      "name": "Karan Singh Magic : 13",
+      "date": "2026-12-13",
+      "city": "Mumbai",
+      "venue": "The Habitat: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/karan-singh-magic-13/3900030644689528"
+    },
+    {
+      "name": "GlobalChemShow",
+      "date": "2026-12-13",
+      "city": "Mumbai",
+      "venue": "Bombay Exhibition Centre (BEC)",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/globalchemshow/3700031116510239"
+    },
+    {
+      "name": "Christmas Flea by BTW",
+      "date": "2026-12-13",
+      "city": "Mumbai",
+      "venue": "Khar Gymkhana: Khar",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/christmas-flea-by-btw/3900031053932748"
     },
     {
       "name": "Racing Carnival",
@@ -980,13 +809,13 @@
       "source_url": "https://allevents.in/chennai/onnu-sollanum-stand-up-comedy/3900031031546251"
     },
     {
-      "name": "KYN x VAMOS Chennai Half Marathon 2026",
+      "name": "THENISAI SAARAL",
       "date": "2026-12-13",
       "city": "Chennai",
-      "venue": "Marina Beach: Chennai",
+      "venue": "Raja Annamalai Mandram: Chennai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/kyn-x-vamos-chennai-half-marathon-2026/3900031055249422"
+      "source_url": "https://allevents.in/chennai/thenisai-saaral/3900031092048723"
     },
     {
       "name": "TRICHUR BROTHERS Present CLASSICAL CONCERT",
@@ -1014,15 +843,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/indian-plumbing-conference-and-exhibition/3700031042563703"
-    },
-    {
-      "name": "Atomy Chairman Talk show - 17th Dec 2026",
-      "date": "2026-12-17",
-      "city": "Bangalore",
-      "venue": "Koramangala Indoor Stadium",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/atomy-chairman-talk-show-17th-dec-2026-tickets/80005708458327"
     },
     {
       "name": "Diljit Dosanjh - RuPay Aura India Tour",
@@ -1079,15 +899,6 @@
       "source_url": "https://allevents.in/bangalore/kaifi-aur-main-bengaluru-theatre-festival/3900030977039156"
     },
     {
-      "name": "The Chainsmokers in Mumbai",
-      "date": "2026-12-18",
-      "city": "Mumbai",
-      "venue": "Mahalaxmi Race Course: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/the-chainsmokers-in-mumbai/3300030440492656"
-    },
-    {
       "name": "Sunburn Festival 2026 - Mumbai",
       "date": "2026-12-18",
       "city": "Mumbai",
@@ -1115,6 +926,15 @@
       "source_url": "https://allevents.in/mumbai/sunburn-festival-ft-the-chainsmokers/3900030310656953"
     },
     {
+      "name": "The Chainsmokers in Mumbai",
+      "date": "2026-12-18",
+      "city": "Mumbai",
+      "venue": "Mahalaxmi Race Course: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/the-chainsmokers-in-mumbai/3300030440492656"
+    },
+    {
       "name": "World Hindu Congress 2026 | Mumbai | 18\u201320 Dec",
       "date": "2026-12-18",
       "city": "Mumbai",
@@ -1122,6 +942,24 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/world-hindu-congress-2026-mumbai-18-20-dec/80002086949407"
+    },
+    {
+      "name": "Mere Krishn",
+      "date": "2026-12-18",
+      "city": "Mumbai",
+      "venue": "The Grand Theatre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/mere-krishn/4100030721656351"
+    },
+    {
+      "name": "The Style Quarter Exhibition",
+      "date": "2026-12-18",
+      "city": "Hyderabad",
+      "venue": "Taj Krishna, Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/the-style-quarter-exhibition/200030982556813"
     },
     {
       "name": "DUSHYANTH SRIDHAR's DISCOURSE : BOLAVA VITTHALA",
@@ -1133,6 +971,24 @@
       "source_url": "https://allevents.in/chennai/dushyanth-sridhars-discourse-bolava-vitthala/3900030999347444"
     },
     {
+      "name": "Building materials trade fair for dealers and distributors",
+      "date": "2026-12-18",
+      "city": "Chennai",
+      "venue": "CHENNAI TRADE CENTRE, opposite Ramapuram, Ramapuram, Nandambakkam, Chennai, Tamil Nadu 600089",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/building-materials-trade-fair-for-dealers-and-distributors-tickets/80002034421863"
+    },
+    {
+      "name": "Papa Don't Preach- A Standup Show by Atul Khatri",
+      "date": "2026-12-19",
+      "city": "Mumbai",
+      "venue": "Bal Gandharva Rang Mandir: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/papa-dont-preach-a-standup-show-by-atul-khatri/3900031119127438"
+    },
+    {
       "name": "Aditya Rikhari in Mumbai",
       "date": "2026-12-19",
       "city": "Mumbai",
@@ -1142,13 +998,31 @@
       "source_url": "https://allevents.in/mumbai/aditya-rikhari-in-mumbai/3300030728647122"
     },
     {
-      "name": "Mere Yaar ki Shaadi a Comedy Show by Aakash Mehta",
+      "name": "D for Drama: DHUMRAPAAN (A)",
+      "date": "2026-12-19",
+      "city": "Mumbai",
+      "venue": "Prithvi Theatre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/d-for-drama-dhumrapaan-a/3900031131368809"
+    },
+    {
+      "name": "Festival Of Festive Music 2026 Mumbai Edition",
+      "date": "2026-12-19",
+      "city": "Mumbai",
+      "venue": "St. Andrews Auditorium: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/festival-of-festive-music-2026-mumbai-edition/3900030975129333"
+    },
+    {
+      "name": "Deccan Folk Jam with The Raghu Dixit Project",
       "date": "2026-12-19",
       "city": "Hyderabad",
-      "venue": "Backspace: Hyderabad",
-      "cat": "comedy",
+      "venue": "Kingdome Klub and Kitchen: Hyderabad",
+      "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/mere-yaar-ki-shaadi-a-comedy-show-by-aakash-mehta/3900030944773031"
+      "source_url": "https://allevents.in/hyderabad/deccan-folk-jam-with-the-raghu-dixit-project/3900030984205027"
     },
     {
       "name": "Natya Thoranam 2026",
@@ -1160,13 +1034,22 @@
       "source_url": "https://allevents.in/hyderabad/natya-thoranam-2026/3900030977283320"
     },
     {
-      "name": "Deccan Folk Jam with The Raghu Dixit Project",
+      "name": "Mere Yaar ki Shaadi a Comedy Show by Aakash Mehta",
       "date": "2026-12-19",
       "city": "Hyderabad",
-      "venue": "Kingdome Klub and Kitchen: Hyderabad",
+      "venue": "Backspace: Hyderabad",
+      "cat": "comedy",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/mere-yaar-ki-shaadi-a-comedy-show-by-aakash-mehta/3900030944773031"
+    },
+    {
+      "name": "Gingerbread Cookies with Royal Icing Piping",
+      "date": "2026-12-19",
+      "city": "Hyderabad",
+      "venue": "100 Folds Academy: Hyderabad",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/deccan-folk-jam-with-the-raghu-dixit-project/3900030984205027"
+      "source_url": "https://allevents.in/hyderabad/gingerbread-cookies-with-royal-icing-piping/3900031150874045"
     },
     {
       "name": "UNNIKRISHNAN &amp; UTHARA present CLASSICAL CONCERT",
@@ -1214,6 +1097,15 @@
       "source_url": "https://allevents.in/hyderabad/bhajan-concert/3900031090116036"
     },
     {
+      "name": "LITTLEPRENEURS - Christmas Edition Kids Market",
+      "date": "2026-12-20",
+      "city": "Hyderabad",
+      "venue": "T - Works: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/littlepreneurs-christmas-edition-kids-market/3900030997472521"
+    },
+    {
       "name": "Toyota Presents Drum Tao India Tour 2026 Hyderabad",
       "date": "2026-12-20",
       "city": "Hyderabad",
@@ -1221,15 +1113,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/toyota-presents-drum-tao-india-tour-2026-hyderabad/3900031160672009"
-    },
-    {
-      "name": "Aise Kaise by Amit Tandon Stand Up Comedy Special",
-      "date": "2026-12-20",
-      "city": "Chennai",
-      "venue": "Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
-      "cat": "comedy",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/aise-kaise-by-amit-tandon-stand-up-comedy-special/3900031046352325"
     },
     {
       "name": "SID SRIRAM CLASSICAL CONCERT",
@@ -1241,6 +1124,15 @@
       "source_url": "https://allevents.in/chennai/sid-sriram-classical-concert/3900030999085121"
     },
     {
+      "name": "Aise Kaise by Amit Tandon Stand Up Comedy Special",
+      "date": "2026-12-20",
+      "city": "Chennai",
+      "venue": "Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
+      "cat": "comedy",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/aise-kaise-by-amit-tandon-stand-up-comedy-special/3900031046352325"
+    },
+    {
       "name": "Tribute of Melody Queen - S. Janaki",
       "date": "2026-12-20",
       "city": "Chennai",
@@ -1248,6 +1140,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/tribute-of-melody-queen-s-janaki/3900030752342328"
+    },
+    {
+      "name": "KID'S SANTA WALKATHON SEASON 2",
+      "date": "2026-12-20",
+      "city": "Chennai",
+      "venue": "DECATHLON SPORTS NOLAMBUR - MOGAPPAIR - CHENNAI",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/kids-santa-walkathon-season-2-tickets/80002822411685"
     },
     {
       "name": "KIDS SANTA WALKATHON SEASON 2",
@@ -1266,6 +1167,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/sudha-ragunathan-presents-classical-concert/3900030999664307"
+    },
+    {
+      "name": "Punha Sahi Re Sahi",
+      "date": "2026-12-22",
+      "city": "Mumbai",
+      "venue": "Ram Ganesh Gadkari Rangayatan: Thane",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/punha-sahi-re-sahi/3900031143161536"
     },
     {
       "name": "INTIMASIA -Worlds second largest Trade show co-loacted with SOURCENXT",
@@ -1295,15 +1205,6 @@
       "source_url": "https://allevents.in/hyderabad/santopia-santas-secret-paradise/3900031057422821"
     },
     {
-      "name": "SCC Picnic Cinema - Christmas Special",
-      "date": "2026-12-24",
-      "city": "Hyderabad",
-      "venue": "ONEGOLF BREWERY: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/scc-picnic-cinema-christmas-special/3900031166959005"
-    },
-    {
       "name": "PADMA SUBRAHMANYAM presents BHARATHIKKU ANJALI",
       "date": "2026-12-25",
       "city": "Chennai",
@@ -1311,6 +1212,33 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/padma-subrahmanyam-presents-bharathikku-anjali/3900030999542407"
+    },
+    {
+      "name": "Aditya Gadhvi Live - The Sounds of Gujarat",
+      "date": "2026-12-26",
+      "city": "Mumbai",
+      "venue": "The Grand Theatre, NMACC",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/aditya-gadhvi-live-the-sounds-of-gujarat/3900030975125512"
+    },
+    {
+      "name": "Francis Mercier- Live in Hyderabad",
+      "date": "2026-12-26",
+      "city": "Hyderabad",
+      "venue": "Hyderabad , Telengana. India",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/francis-mercier-live-in-hyderabad/200030736743922"
+    },
+    {
+      "name": "SOORYA GAYATHRI presents DEVOTIONAL SONGS",
+      "date": "2026-12-26",
+      "city": "Chennai",
+      "venue": "Bharat Kalachar: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/soorya-gayathri-presents-devotional-songs/3900030999066552"
     },
     {
       "name": "Chennai Drum Fest 2026",
@@ -1322,6 +1250,24 @@
       "source_url": "https://allevents.in/chennai/chennai-drum-fest-2026/3900030977387906"
     },
     {
+      "name": "PADMINI KRISHNAMURTHY'S PADUMAIGAL SOLLUM KADAIGAL",
+      "date": "2026-12-26",
+      "city": "Chennai",
+      "venue": "Bharat Kalachar: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/padmini-krishnamurthys-padumaigal-sollum-kadaigal/3900030999590040"
+    },
+    {
+      "name": "Kal ki Chinta Nahi Karta ft. Ravi Gupta",
+      "date": "2026-12-27",
+      "city": "Chennai",
+      "venue": "Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/kal-ki-chinta-nahi-karta-ft-ravi-gupta/3900030764279659"
+    },
+    {
       "name": "MALLADI BROTHERS present CLASSICAL CONCERT",
       "date": "2026-12-27",
       "city": "Chennai",
@@ -1331,6 +1277,15 @@
       "source_url": "https://allevents.in/chennai/malladi-brothers-present-classical-concert/3900030999573207"
     },
     {
+      "name": "Super Kids Fun Run 2026 by Kalam Sports Academy",
+      "date": "2026-12-27",
+      "city": "Chennai",
+      "venue": "Decathlon Nolambur",
+      "cat": "sports",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/super-kids-fun-run-2026-by-kalam-sports-academy-tickets/80002247160619"
+    },
+    {
       "name": "NANDHINI SURESH presents HARA HARA NANDHAN",
       "date": "2026-12-28",
       "city": "Chennai",
@@ -1338,15 +1293,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/nandhini-suresh-presents-hara-hara-nandhan/3900030999668548"
-    },
-    {
-      "name": "The Final Countdown - Mumbai's Biggest NYE Party",
-      "date": "2026-12-31",
-      "city": "Mumbai",
-      "venue": "Bar Bank - Juhu: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/the-final-countdown-mumbais-biggest-nye-party/3900031075430120"
     },
     {
       "name": "THE PRISM CIRCUS 2027 ft KARTHIK",
@@ -1403,6 +1349,24 @@
       "source_url": "https://allevents.in/hyderabad/new-year-carnival-2027-the-luxury-celebration/3900031038895424"
     },
     {
+      "name": "Hyderabads Biggest Open Air New Year Celebrations",
+      "date": "2026-12-31",
+      "city": "Hyderabad",
+      "venue": "Sri Palani Conventions: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/hyderabads-biggest-open-air-new-year-celebrations/3900031059068104"
+    },
+    {
+      "name": "RESOLUTION 2027 INDIA",
+      "date": "2026-12-31",
+      "city": "Hyderabad",
+      "venue": "Venue To Be Announced: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/resolution-2027-india/3900030707944803"
+    },
+    {
       "name": "CARNIVAL UNDER THE SKY-NYE 2027 @LE ROYAL MERIDIEN",
       "date": "2026-12-31",
       "city": "Chennai",
@@ -1412,13 +1376,40 @@
       "source_url": "https://allevents.in/chennai/carnival-under-the-sky-nye-2027-le-royal-meridien/3900031117237046"
     },
     {
-      "name": "LEVEL UP \u2013 Every Stride. A Greater Purpose. \ud83c\udfc3\u2764\ufe0f Five runners. Different distances. One shared missi",
-      "date": "2027-01-03",
+      "name": "PROJECT 2027 - CHENNAI'S NEW YEAR PARTY - NYE 2027",
+      "date": "2026-12-31",
       "city": "Chennai",
-      "venue": "No 16, Mahalakshmi street , Padi, India 600050, Tamil Nadu",
+      "venue": "Courtyard by Marriott Chennai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/level-up-every-stride-a-greater-purpose-five-runners-different-distances-one-shared-missi/200031164877754"
+      "source_url": "https://allevents.in/chennai/project-2027-chennais-new-year-party-nye-2027/3900031119557201"
+    },
+    {
+      "name": "EVOLVE 2027",
+      "date": "2026-12-31",
+      "city": "Chennai",
+      "venue": "Taj Club House: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/evolve-2027/3900031141255529"
+    },
+    {
+      "name": "State Level Kids/Junior Badminton Tournament 27",
+      "date": "2027-01-10",
+      "city": "Chennai",
+      "venue": "Madras Arena Turf and Badminton: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/state-level-kids-junior-badminton-tournament-27/3900031075521800"
+    },
+    {
+      "name": "State Level Inter School Athletic Championship 2027",
+      "date": "2027-01-24",
+      "city": "Chennai",
+      "venue": "SDAT Nehru Park",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/state-level-inter-school-athletic-championship-2027-tickets/80001230614595"
     },
     {
       "name": "A R Rahman The Wonderment Tour Live - Hyderabad",
