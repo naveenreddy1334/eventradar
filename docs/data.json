@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T12:56:29.871578Z",
+  "generated_at": "2026-12-27T22:01:06.209948Z",
   "sources": {
     "allevents.in": {
-      "last_success": "2026-12-27T12:55:58.796695Z",
+      "last_success": "2026-12-27T22:00:35.053945Z",
       "event_count": 183,
       "status": "ok"
     },
@@ -42,6 +42,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/bolly-saturday-ft-dj-abs/3900031353331507"
+    },
+    {
+      "name": "Francis Mercier - Live in Hyderabad",
+      "date": "2026-12-26",
+      "city": "Hyderabad",
+      "venue": "Quake Arena: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/francis-mercier-live-in-hyderabad/3900030977255545"
     },
     {
       "name": "Aise Kaise by Amit Tandon",
@@ -131,7 +140,7 @@
       "venue": "Sri Ramanujar Millennium Hall: Chennai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/margazhi-utsavam-2026/3900031262594334"
+      "source_url": "https://allevents.in/chennai/margazhi-utsavam-2026/3900031260434719"
     },
     {
       "name": "Hara Hara Nandhan | Classical Dance | Margazhi Mahotsav",
@@ -188,6 +197,15 @@
       "source_url": "https://allevents.in/bangalore/novaland-2027-bangalores-biggest-new-year-party/3900031183205246"
     },
     {
+      "name": "Kollywood Takeover NEW YEAR'S EVE 2027",
+      "date": "2026-12-31",
+      "city": "Bangalore",
+      "venue": "GToxe (The Premium Rooftop Vibe)",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/bangalore/kollywood-takeover-new-years-eve-2027-tickets/80008958320857"
+    },
+    {
       "name": "Biggest Open Air New Year Party 2027 - EUPHORIA",
       "date": "2026-12-31",
       "city": "Bangalore",
@@ -206,13 +224,13 @@
       "source_url": "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722"
     },
     {
-      "name": "Kollywood Takeover NEW YEAR'S EVE 2027",
+      "name": "THE BIG COUNTDOWN NYE 2027",
       "date": "2026-12-31",
       "city": "Bangalore",
-      "venue": "GToxe (The Premium Rooftop Vibe)",
+      "venue": "The Leela Bhartiya City Bengaluru - Hotel Conventions Residences, Thanisandra Main Road, Thirumenahalli, Devin Paradise Enclave, Kannuru, Bengaluru, Karnataka, India",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/kollywood-takeover-new-years-eve-2027-tickets/80008958320857"
+      "source_url": "https://allevents.in/bangalore/the-big-countdown-nye-2027-tickets/80001979334093"
     },
     {
       "name": "New Year's Eve, Wonderla Amusement Park Bengaluru",
@@ -233,15 +251,6 @@
       "source_url": "https://allevents.in/bangalore/new-year-fashion-party-tickets/80005691140300"
     },
     {
-      "name": "New Years Eve x Vivanta - Rio Carnival Season 12",
-      "date": "2026-12-31",
-      "city": "Bangalore",
-      "venue": "Vivanta By Taj, Whitefield: Bengaluru",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/new-years-eve-x-vivanta-rio-carnival-season-12/3900031239896540"
-    },
-    {
       "name": "AURA New Year Eve 2027 at Courtyard By Marriott",
       "date": "2026-12-31",
       "city": "Bangalore",
@@ -251,13 +260,13 @@
       "source_url": "https://allevents.in/bangalore/aura-new-year-eve-2027-at-courtyard-by-marriott/3900031091122754"
     },
     {
-      "name": "MMXXVII Rooftop Opening Night ft Lobo Miro NYE",
+      "name": "New Years Eve x Vivanta - Rio Carnival Season 12",
       "date": "2026-12-31",
       "city": "Bangalore",
-      "venue": "Skyye: Bengaluru",
+      "venue": "Vivanta By Taj, Whitefield: Bengaluru",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/mmxxvii-rooftop-opening-night-ft-lobo-miro-nye/3900031357639839"
+      "source_url": "https://allevents.in/bangalore/new-years-eve-x-vivanta-rio-carnival-season-12/3900031239896540"
     },
     {
       "name": "INDIRANAGAR BIGGEST NYE 2027 at VAPOUR",
@@ -269,13 +278,22 @@
       "source_url": "https://allevents.in/bangalore/indiranagar-biggest-nye-2027-at-vapour/3900031198604757"
     },
     {
-      "name": "Pure Love's Disco Fever 2027 BANGALORE",
+      "name": "MMXXVII Rooftop Opening Night ft Lobo Miro NYE",
       "date": "2026-12-31",
       "city": "Bangalore",
-      "venue": "The Lalit Ashok: Bengaluru",
+      "venue": "Skyye: Bengaluru",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/pure-loves-disco-fever-2027-bangalore/3900031279120802"
+      "source_url": "https://allevents.in/bangalore/mmxxvii-rooftop-opening-night-ft-lobo-miro-nye/3900031357639839"
+    },
+    {
+      "name": "NYE NOIR 2027",
+      "date": "2026-12-31",
+      "city": "Navi Mumbai",
+      "venue": "The Park Navi Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/navi-mumbai/nye-noir-2027-tickets/80002630514673"
     },
     {
       "name": "NYE 2027 at Asilo: The High Society Affair",
@@ -339,15 +357,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/the-coastal-affair-at-novotel-juhu/3900031260418654"
-    },
-    {
-      "name": "365 DAYS LATER - The Bollywood Replay",
-      "date": "2026-12-31",
-      "city": "Mumbai",
-      "venue": "Someplace Else - Bandra East: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/365-days-later-the-bollywood-replay/3900031194396401"
     },
     {
       "name": "Midnight Magic NYE 2027",
@@ -420,6 +429,33 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/the-final-countdown-with-therapy/4100031379751744"
+    },
+    {
+      "name": "Showtime in Las Vegas 2.0",
+      "date": "2026-12-31",
+      "city": "Mumbai",
+      "venue": "Dobaraa India All Day Pub: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/showtime-in-las-vegas-20/3900031289534257"
+    },
+    {
+      "name": "New Year Bash - Welcoming 2027",
+      "date": "2026-12-31",
+      "city": "Mumbai",
+      "venue": "Glitte The Super Club: Thane",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/new-year-bash-welcoming-2027/3900031182932045"
+    },
+    {
+      "name": "NYE 2027 GLITZ &amp; GLAMOUR, Andheri NEW YEAR",
+      "date": "2026-12-31",
+      "city": "Mumbai",
+      "venue": "Hotel Goldfinch: Mumbai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/nye-2027-glitz-and-glamour-andheri-new-year/3900031185609441"
     },
     {
       "name": "NYE ABOVE THE CITY",
@@ -764,6 +800,15 @@
       "source_url": "https://allevents.in/chennai/the-nova-27-omr-biggest-new-year-party/3900031201905651"
     },
     {
+      "name": "EVOLVE 2027",
+      "date": "2026-12-31",
+      "city": "Chennai",
+      "venue": "Taj Club House: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/evolve-2027/3900031141255529"
+    },
+    {
       "name": "GLOW UP 2027 CHENNAI'S BIGGEST NEON NYE PARTY",
       "date": "2026-12-31",
       "city": "Chennai",
@@ -827,13 +872,13 @@
       "source_url": "https://allevents.in/chennai/the-spice-grand-festival-feast/3900031230046511"
     },
     {
-      "name": "Essay Ensemble's ARRE O HENRY",
-      "date": "2027-01-01",
-      "city": "Mumbai",
-      "venue": "Prithvi Theatre",
+      "name": "NYE 2027 - OPEN AIR EA MALL CONCERT",
+      "date": "2026-12-31",
+      "city": "Chennai",
+      "venue": "Express Avenue Mall",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/essay-ensembles-arre-o-henry/3900031243132313"
+      "source_url": "https://allevents.in/chennai/nye-2027-open-air-ea-mall-concert/4100031383726958"
     },
     {
       "name": "ganpati bappa visarjan",
@@ -926,15 +971,6 @@
       "source_url": "https://allevents.in/mumbai/ansh-theatre-group-sir-sir-sarla/3900031311449852"
     },
     {
-      "name": "Akvarious Productions SISSY",
-      "date": "2027-01-02",
-      "city": "Mumbai",
-      "venue": "Prithvi House: Juhu, Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/akvarious-productions-sissy/3900031264072039"
-    },
-    {
       "name": "Kyunki Me Jhooth Nahi Bolta Ft. Deepak Sharma",
       "date": "2027-01-02",
       "city": "Hyderabad",
@@ -962,15 +998,6 @@
       "source_url": "https://allevents.in/mumbai/gurukul-pratishthans-18th-bansuri-utsav/3900031321591103"
     },
     {
-      "name": "Akvarious Productions' TALES AROUND THE BONFIRE",
-      "date": "2027-01-03",
-      "city": "Mumbai",
-      "venue": "Prithvi Theatre",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/akvarious-productions-tales-around-the-bonfire/3900031264069610"
-    },
-    {
       "name": "Rustomjee presents SoundRise at the Park | Cooperage Garden 9:30am",
       "date": "2027-01-03",
       "city": "Mumbai",
@@ -978,6 +1005,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/rustomjee-presents-soundrise-at-the-park-cooperage-garden-9-30am-tickets/80004183137535"
+    },
+    {
+      "name": "Akvarious Productions' TALES AROUND THE BONFIRE",
+      "date": "2027-01-03",
+      "city": "Mumbai",
+      "venue": "Prithvi Theatre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/akvarious-productions-tales-around-the-bonfire/3900031264069610"
     },
     {
       "name": "8\u0b86\u0bae\u0bcd \u0b86\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0bb4\u0bbe &amp; \u0baa\u0bca\u0b99\u0bcd\u0b95\u0bb2\u0bcd \u0bb5\u0bbf\u0bb4\u0bbe \u2013 2027 8th Anniversary Celebration &amp; Pongal Vizha \u2013 2027",
@@ -1025,13 +1061,13 @@
       "source_url": "https://allevents.in/hyderabad/hyderabad-atharva-is-back-again-grand-sankranti-mysore-silk-saree-sale/200031177444319"
     },
     {
-      "name": "BUSINESS OWNERS NETWORK DAY",
-      "date": "2027-01-06",
-      "city": "Chennai",
-      "venue": "Taj Connemara",
-      "cat": "corporate",
+      "name": "Kunal Kamra: Standing Up",
+      "date": "2027-01-07",
+      "city": "Mumbai",
+      "venue": "Backspace: Lower Parel, Mumbai",
+      "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/business-owners-network-day/200031340477827"
+      "source_url": "https://allevents.in/mumbai/kunal-kamra-standing-up/3900031057647830"
     },
     {
       "name": "Biggest Gujarati Food Festival 2027",
@@ -1061,15 +1097,6 @@
       "source_url": "https://allevents.in/mumbai/beedi-ft-munawar-faruqui/3900031185592457"
     },
     {
-      "name": "Fats Thearts' EKLAVYA- the wronged",
-      "date": "2027-01-09",
-      "city": "Mumbai",
-      "venue": "Prithvi Theatre",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/fats-thearts-eklavya-the-wronged/3900031355049853"
-    },
-    {
       "name": "Paradox presents Nico Moreno",
       "date": "2027-01-09",
       "city": "Mumbai",
@@ -1077,6 +1104,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/paradox-presents-nico-moreno/3900030046154112"
+    },
+    {
+      "name": "Fats Thearts' EKLAVYA- the wronged",
+      "date": "2027-01-09",
+      "city": "Mumbai",
+      "venue": "Prithvi Theatre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/fats-thearts-eklavya-the-wronged/3900031355049853"
     },
     {
       "name": "Mumbai Margazhi Mahotsavam",
@@ -1131,6 +1167,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/spb-classics-cine-musical-nite-by-spb-charan/3900031245937650"
+    },
+    {
+      "name": "CTMA Busniess Conclave - BIZCON'27",
+      "date": "2027-01-09",
+      "city": "Chennai",
+      "venue": "Taj Coromandel: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/ctma-busniess-conclave-bizcon27/3900031279637812"
     },
     {
       "name": "RANG - Classical Roots, Modern Colours",
@@ -1205,15 +1250,6 @@
       "source_url": "https://allevents.in/chennai/grand-veena-fusion-concert-by-rajhesh-vaidhya/3900031245941409"
     },
     {
-      "name": "Rungli Rungliot",
-      "date": "2027-01-15",
-      "city": "Mumbai",
-      "venue": "The Studio Theatre, NMACC",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/rungli-rungliot/3900031313889502"
-    },
-    {
       "name": "Daru Badnaam - A Comedy Show by Inder Sahani",
       "date": "2027-01-15",
       "city": "Hyderabad",
@@ -1259,31 +1295,13 @@
       "source_url": "https://allevents.in/chennai/harikatha-by-vishakha-hari/3900031247229028"
     },
     {
-      "name": "The Primetime Theatre Co- Salaam Noni Appa",
-      "date": "2027-01-19",
-      "city": "Mumbai",
-      "venue": "Prithvi Theatre",
-      "cat": "theatre",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/the-primetime-theatre-co-salaam-noni-appa/3900031263301923"
-    },
-    {
-      "name": "ADVAIT 9.0- South INDIA Mega Apparel Trade Fair",
-      "date": "2027-01-19",
+      "name": "Online Safety Conference, Chennai Edition 2027",
+      "date": "2027-01-18",
       "city": "Chennai",
-      "venue": "EVP convention centre Santhosha Nagar Chennai- Bangalore NH, Chembarambakkam, Chennai, Tamil Nadu",
+      "venue": "Chennai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/advait-90-south-india-mega-apparel-trade-fair/200031192057240"
-    },
-    {
-      "name": "CHENNAI BUSINESS CONCLAVE",
-      "date": "2027-01-20",
-      "city": "Chennai",
-      "venue": "Taj Coromandel, Chennai",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/chennai-business-conclave-tickets/80002903425411"
+      "source_url": "https://allevents.in/chennai/online-safety-conference-chennai-edition-2027/4700031227075648"
     },
     {
       "name": "Citi NCPA Aadi Anant: Baithak to Bollywood",
@@ -1313,6 +1331,15 @@
       "source_url": "https://allevents.in/hyderabad/bansuri-jab-gaane-lage/3900031199375738"
     },
     {
+      "name": "Suku Suku",
+      "date": "2027-01-24",
+      "city": "Hyderabad",
+      "venue": "Ravindra Bharathi: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/suku-suku/3900031344916653"
+    },
+    {
       "name": "Don't Give Your Best by Rahul Subramanian",
       "date": "2027-01-24",
       "city": "Chennai",
@@ -1329,15 +1356,6 @@
       "cat": "theatre",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/27-seconds-hyderabad-theatre-festival/3900031238674743"
-    },
-    {
-      "name": "Global Business Conclave 2027 Chennai",
-      "date": "2027-01-30",
-      "city": "Chennai",
-      "venue": "Taj Coromandel: Chennai",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/global-business-conclave-2027-chennai/3900030857927931"
     },
     {
       "name": "The Pretty Reckless, Die Spitz, Mali, Foo Fighters in Mumbai",
@@ -1367,24 +1385,6 @@
       "source_url": "https://allevents.in/hyderabad/dhumrapaan-hyderabad-theatre-festival/3900031238673500"
     },
     {
-      "name": "Restaurant Awards 2027 - Telangana &amp; Andhra Pradesh Edition",
-      "date": "2027-02-01",
-      "city": "Hyderabad",
-      "venue": "Hotel The Trident, Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/restaurant-awards-2027-telangana-and-andhra-pradesh-edition/200031373754825"
-    },
-    {
-      "name": "KISAN Agri Show Hyderabad",
-      "date": "2027-02-03",
-      "city": "Hyderabad",
-      "venue": "Hitex Exhibition Center",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/kisan-agri-show-hyderabad/3700031103507217"
-    },
-    {
       "name": "Not this again By Kanan Gill",
       "date": "2027-02-07",
       "city": "Hyderabad",
@@ -1394,22 +1394,31 @@
       "source_url": "https://allevents.in/hyderabad/not-this-again-by-kanan-gill/3900031141107136"
     },
     {
-      "name": "BioAsia",
-      "date": "2027-02-14",
-      "city": "Hyderabad",
-      "venue": "Hyderabad",
+      "name": "Renewable Energy Expo - Chennai",
+      "date": "2027-02-10",
+      "city": "Chennai",
+      "venue": "Chennai Trade Centre",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/bioasia/3700031278844542"
+      "source_url": "https://allevents.in/chennai/renewable-energy-expo-chennai/3700031038420859"
     },
     {
-      "name": "Sounds Of Harris Jayaraj live in Concert Chennai",
-      "date": "2027-02-27",
-      "city": "Chennai",
-      "venue": "YMCA Nandanam: Chennai",
+      "name": "Johnnie&amp;Co Music Festival Ft.Charlie Puth &amp; Ellie",
+      "date": "2027-02-13",
+      "city": "Mumbai",
+      "venue": "Mahalaxmi Race Course: Mumbai",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/sounds-of-harris-jayaraj-live-in-concert-chennai/3900031083297330"
+      "source_url": "https://allevents.in/mumbai/johnnieandco-music-festival-ftcharlie-puth-and-ellie/3900031154171355"
+    },
+    {
+      "name": "Water Today's Water Expo 2027",
+      "date": "2027-02-25",
+      "city": "Chennai",
+      "venue": "Chennai Trade Centre - Nandambakkam",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/water-todays-water-expo-2027-tickets/80001126282963"
     },
     {
       "name": "Jashn-e-Ramzan",
@@ -1430,22 +1439,31 @@
       "source_url": "https://allevents.in/hyderabad/ram-rang-rediscovering-the-ramayana/3900031082706033"
     },
     {
-      "name": "Medicall Hyderabad",
-      "date": "2027-04-01",
+      "name": "Alan Walker - Legend Of Atlantis",
+      "date": "2027-03-19",
       "city": "Hyderabad",
-      "venue": "Hitex Exhibition Center",
+      "venue": "GMR Arena",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/medicall-hyderabad/3700031042395300"
+      "source_url": "https://allevents.in/hyderabad/alan-walker-legend-of-atlantis/4100031030811253"
     },
     {
-      "name": "AUTOTECHNICIA 2027",
-      "date": "2027-04-30",
+      "name": "Hyderabad Jewellery, Pearl &amp; Gem Fair 2027",
+      "date": "2027-05-07",
       "city": "Hyderabad",
       "venue": "HITEX Exhibition Centre, Hyderabad, India",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/autotechnicia-2027/200031303846238"
+      "source_url": "https://allevents.in/hyderabad/hyderabad-jewellery-pearl-and-gem-fair-2027/200031192982322"
+    },
+    {
+      "name": "Aakasam Enatido",
+      "date": "2027-11-28",
+      "city": "Hyderabad",
+      "venue": "Ameyaa Social: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/aakasam-enatido/3900031070574423"
     }
   ]
 }
