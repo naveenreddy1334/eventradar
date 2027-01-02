@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-02T05:39:16.986847Z",
+  "generated_at": "2027-01-02T13:24:53.195166Z",
   "sources": {
     "allevents.in": {
-      "last_success": "2027-01-02T05:38:45.756999Z",
+      "last_success": "2027-01-02T13:24:21.762310Z",
       "event_count": 175,
       "status": "ok"
     },
@@ -16,15 +16,6 @@
     "bookmyshow.com"
   ],
   "events": [
-    {
-      "name": "Fountain of Joy - Dhirubhai Ambani Square",
-      "date": "2027-01-01",
-      "city": "Mumbai",
-      "venue": "Dhirubhai Ambani Square: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/fountain-of-joy-dhirubhai-ambani-square/3900031417711828"
-    },
     {
       "name": "CANOPY FREQUENCY 2027 ft.DJ NOVLIK &amp; DJ VENKAT",
       "date": "2027-01-01",
@@ -62,13 +53,13 @@
       "source_url": "https://allevents.in/hyderabad/pizza-making/3900031417915621"
     },
     {
-      "name": "Jharokha Art",
-      "date": "2027-01-01",
-      "city": "Chennai",
-      "venue": "Third Wave Coffee, Kilpauk: Chennai",
+      "name": "South Indian Tamil Cinema Night",
+      "date": "2027-01-02",
+      "city": "Bangalore",
+      "venue": "Babylonia - Global Food and Cocktails",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/jharokha-art/3900031411649007"
+      "source_url": "https://allevents.in/bangalore/south-indian-tamil-cinema-night-tickets/80003521858271"
     },
     {
       "name": "Play Arena Bengaluru",
@@ -107,13 +98,13 @@
       "source_url": "https://allevents.in/mumbai/kumar-sanu-live-in-concert-mumbai/3900030134642729"
     },
     {
-      "name": "NMACC Tours",
+      "name": "Yada Kadachit Returns",
       "date": "2027-01-02",
       "city": "Mumbai",
-      "venue": "Nita Mukesh Ambani Cultural Centre",
+      "venue": "Shree Shivaji Mandir: Dadar",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/nmacc-tours/3900031417952240"
+      "source_url": "https://allevents.in/mumbai/yada-kadachit-returns/3900031407020827"
     },
     {
       "name": "Halwa by Amit Tandon-Mumbai",
@@ -125,13 +116,31 @@
       "source_url": "https://allevents.in/mumbai/halwa-by-amit-tandon-mumbai/3900031048641449"
     },
     {
-      "name": "Yada Kadachit Returns",
+      "name": "Infinity Mirrored Room",
       "date": "2027-01-02",
       "city": "Mumbai",
-      "venue": "Shree Shivaji Mandir: Dadar",
+      "venue": "Infinity Room, Nita Mukesh Ambani Cultural Centre",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/yada-kadachit-returns/3900031407020827"
+      "source_url": "https://allevents.in/mumbai/infinity-mirrored-room/3900031404284928"
+    },
+    {
+      "name": "BooksByWeight Sale @ Sunderbai Hall, Churchgate   From Saturday 02 Jan to Tuesday 05 January 2027",
+      "date": "2027-01-02",
+      "city": "Mumbai",
+      "venue": "Sunderbai Hall (Churchgate)",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/booksbyweight-sale-sunderbai-hall-churchgate-from-saturday-02-jan-to-tuesday-05-january-2027/200031303720026"
+    },
+    {
+      "name": "NMACC Tours",
+      "date": "2027-01-02",
+      "city": "Mumbai",
+      "venue": "Nita Mukesh Ambani Cultural Centre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/nmacc-tours/3900031417952240"
     },
     {
       "name": "Akvarious Productions' 305 GALLI MANTOLA",
@@ -197,15 +206,6 @@
       "source_url": "https://allevents.in/hyderabad/christmas-camp-3years-12years/3900031410874701"
     },
     {
-      "name": "INFUSION LIVE BAND",
-      "date": "2027-01-02",
-      "city": "Hyderabad",
-      "venue": "Raasta: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/infusion-live-band/3900031410837632"
-    },
-    {
       "name": "Pizza Making Workshop",
       "date": "2027-01-02",
       "city": "Hyderabad",
@@ -242,13 +242,22 @@
       "source_url": "https://allevents.in/hyderabad/koi-pond-resin-art/3900031410688401"
     },
     {
-      "name": "Beach Resin Art Workshop in Hyderabad",
+      "name": "INFUSION LIVE BAND",
       "date": "2027-01-02",
       "city": "Hyderabad",
-      "venue": "Third Wave Coffee, Banjara Hills: Hyderabad",
-      "cat": "education",
+      "venue": "Raasta: Hyderabad",
+      "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/beach-resin-art-workshop-in-hyderabad/3900031410771207"
+      "source_url": "https://allevents.in/hyderabad/infusion-live-band/3900031410837632"
+    },
+    {
+      "name": "Pizza Making Masterclass",
+      "date": "2027-01-02",
+      "city": "Hyderabad",
+      "venue": "100 Folds Academy: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/pizza-making-masterclass/3900031410819834"
     },
     {
       "name": "Clay Crafting",
@@ -285,15 +294,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/moon-lamp-crafting/3900031418691735"
-    },
-    {
-      "name": "Pizza Making Masterclass",
-      "date": "2027-01-02",
-      "city": "Hyderabad",
-      "venue": "100 Folds Academy: Hyderabad",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/pizza-making-masterclass/3900031410819834"
     },
     {
       "name": "SAI VIGNESH &amp; KAVYA MURALIDHARAN's DANCE DRAMA",
@@ -341,6 +341,15 @@
       "source_url": "https://allevents.in/chennai/painting-workshop/3900031412353548"
     },
     {
+      "name": "ELLAMAE THAMASH THAN",
+      "date": "2027-01-02",
+      "city": "Chennai",
+      "venue": "Dr MGR Janaki College Auditorium. A/c Satya Studio",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/ellamae-thamash-than/3900031176303308"
+    },
+    {
       "name": "Bhajan Jamming 5.0 (New Year Edition)",
       "date": "2027-01-03",
       "city": "Mumbai",
@@ -357,15 +366,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/gurukul-pratishthans-18th-bansuri-utsav/3900031321591103"
-    },
-    {
-      "name": "Rustomjee presents SoundRise at the Park | Cooperage Garden 9:30am",
-      "date": "2027-01-03",
-      "city": "Mumbai",
-      "venue": "Cooperage Bandstand Garden",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/rustomjee-presents-soundrise-at-the-park-cooperage-garden-9-30am-tickets/80004183137535"
     },
     {
       "name": "MAGICAL PANCHAM",
@@ -393,6 +393,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/aamchi-mumbai-marathon/3900030974338341"
+    },
+    {
+      "name": "Rustomjee presents SoundRise at the Park | Cooperage Garden 9:30am",
+      "date": "2027-01-03",
+      "city": "Mumbai",
+      "venue": "Cooperage Bandstand Garden",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/rustomjee-presents-soundrise-at-the-park-cooperage-garden-9-30am-tickets/80004183137535"
     },
     {
       "name": "A Century of Sarangi Magic",
@@ -440,15 +449,6 @@
       "source_url": "https://allevents.in/hyderabad/maverick-auto-expo-and-car-racing/3900031410878210"
     },
     {
-      "name": "Bollywood Jamming 2000's Rewinds Ft Band Corporate",
-      "date": "2027-01-03",
-      "city": "Hyderabad",
-      "venue": "Klyra Socials Cafe: Hyderabad",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/bollywood-jamming-2000s-rewinds-ft-band-corporate/3900031415307200"
-    },
-    {
       "name": "8\u0b86\u0bae\u0bcd \u0b86\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0bb4\u0bbe &amp; \u0baa\u0bca\u0b99\u0bcd\u0b95\u0bb2\u0bcd \u0bb5\u0bbf\u0bb4\u0bbe \u2013 2027 8th Anniversary Celebration &amp; Pongal Vizha \u2013 2027",
       "date": "2027-01-03",
       "city": "Hyderabad",
@@ -465,6 +465,42 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/the-park-classic-brunch/3900031415315422"
+    },
+    {
+      "name": "Handcuff and paint - Hyderabad",
+      "date": "2027-01-03",
+      "city": "Hyderabad",
+      "venue": "Red Rhino-Craft Brewery and Kitchen: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/handcuff-and-paint-hyderabad/3900031422144108"
+    },
+    {
+      "name": "Bollywood Jamming 2000's Rewinds Ft Band Corporate",
+      "date": "2027-01-03",
+      "city": "Hyderabad",
+      "venue": "Klyra Socials Cafe: Hyderabad",
+      "cat": "corporate",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/bollywood-jamming-2000s-rewinds-ft-band-corporate/3900031415307200"
+    },
+    {
+      "name": "Music Journey",
+      "date": "2027-01-03",
+      "city": "Chennai",
+      "venue": "Kamarajar Arangam: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/music-journey/3900030666515231"
+    },
+    {
+      "name": "Mahabharathil Mangatha",
+      "date": "2027-01-03",
+      "city": "Chennai",
+      "venue": "Dr MGR Janaki College Auditorium. A/c Satya Studio",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/mahabharathil-mangatha/3900031176307357"
     },
     {
       "name": "Pawga presents Reset for 2027 Kitten Yoga at Blue Cross Rescues",
@@ -584,15 +620,6 @@
       "source_url": "https://allevents.in/hyderabad/thursday-special-ft-the-vibe/3900031410846254"
     },
     {
-      "name": "Agam Band &amp; Three Forces, One Stage",
-      "date": "2027-01-08",
-      "city": "Bangalore",
-      "venue": "Prestige Centre for Performing Arts: Bengaluru",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/bangalore/agam-band-and-three-forces-one-stage/3900031131583052"
-    },
-    {
       "name": "Kenny Sebastian Live",
       "date": "2027-01-08",
       "city": "Mumbai",
@@ -629,15 +656,6 @@
       "source_url": "https://allevents.in/hyderabad/hi-life-hyderabad/200031391837118"
     },
     {
-      "name": "SAARANG 2027: EDM x INDIE NIGHT",
-      "date": "2027-01-08",
-      "city": "Chennai",
-      "venue": "Open Air Theater",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/saarang-2027-edm-x-indie-night/4100031402328705"
-    },
-    {
       "name": "SREKALA BHARATH &amp; THEJAS present MOKSHA MARGAM",
       "date": "2027-01-08",
       "city": "Chennai",
@@ -645,6 +663,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/srekala-bharath-and-thejas-present-moksha-margam/3900031415037039"
+    },
+    {
+      "name": "SAARANG 2027: EDM x INDIE NIGHT",
+      "date": "2027-01-08",
+      "city": "Chennai",
+      "venue": "Open Air Theater",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/saarang-2027-edm-x-indie-night/4100031402328705"
     },
     {
       "name": "Happy New Agentic Year!",
@@ -683,15 +710,6 @@
       "source_url": "https://allevents.in/mumbai/beedi-ft-munawar-faruqui/3900031185592457"
     },
     {
-      "name": "All The Best",
-      "date": "2027-01-09",
-      "city": "Mumbai",
-      "venue": "Ravindra Natya Mandir: Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/all-the-best/3900031407026232"
-    },
-    {
       "name": "Aamchya Pidhichi Goshtach Vegali",
       "date": "2027-01-09",
       "city": "Mumbai",
@@ -699,24 +717,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/aamchya-pidhichi-goshtach-vegali/3900031407044747"
-    },
-    {
-      "name": "SCC SkyCinema - Tamasha",
-      "date": "2027-01-09",
-      "city": "Mumbai",
-      "venue": "Infiniti Mall: Malad, Mumbai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/scc-skycinema-tamasha/3900031406924222"
-    },
-    {
-      "name": "PARIVARTAN 2027",
-      "date": "2027-01-09",
-      "city": "Navi Mumbai",
-      "venue": "CIDCO Auditorium And Convention Centre",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/navi-mumbai/parivartan-2027/80002110483510"
     },
     {
       "name": "Paradox presents Nico Moreno",
@@ -728,6 +728,15 @@
       "source_url": "https://allevents.in/mumbai/paradox-presents-nico-moreno/3900030046154112"
     },
     {
+      "name": "PARIVARTAN 2027",
+      "date": "2027-01-09",
+      "city": "Navi Mumbai",
+      "venue": "CIDCO Auditorium And Convention Centre",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/navi-mumbai/parivartan-2027/80002110483510"
+    },
+    {
       "name": "Mumbai Margazhi Mahotsavam",
       "date": "2027-01-09",
       "city": "Mumbai",
@@ -735,6 +744,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/mumbai-margazhi-mahotsavam/3900030975110834"
+    },
+    {
+      "name": "NEW YEAR IMPROV OPEN JAM",
+      "date": "2027-01-09",
+      "city": "Hyderabad",
+      "venue": "Kasu Brahmanandha Reddy National Park: Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/new-year-improv-open-jam/3900031421976110"
     },
     {
       "name": "The Philosophy of Resonance",
@@ -782,15 +800,6 @@
       "source_url": "https://allevents.in/hyderabad/cookie-club-eggfree-edition/3900031404335244"
     },
     {
-      "name": "Attam Kondattam, MG @Chennai",
-      "date": "2027-01-09",
-      "city": "Chennai",
-      "venue": "Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/attam-kondattam-mg-chennai/3900031057682148"
-    },
-    {
       "name": "Y GEE MAHENDRA presents &quot;VARADHU KUTTI&quot; DRAMA",
       "date": "2027-01-09",
       "city": "Chennai",
@@ -798,6 +807,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/y-gee-mahendra-presents-varadhu-kutti-drama/3900030977399730"
+    },
+    {
+      "name": "Attam Kondattam, MG @Chennai",
+      "date": "2027-01-09",
+      "city": "Chennai",
+      "venue": "Sir Mutha Venkatasubba Rao Concert Hall: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/attam-kondattam-mg-chennai/3900031057682148"
     },
     {
       "name": "Pongal Peruvizha 2027",
@@ -836,15 +854,6 @@
       "source_url": "https://allevents.in/chennai/ghibrans-divine-live-devotional-concert/3900031183434511"
     },
     {
-      "name": "CTMA Busniess Conclave - BIZCON'27",
-      "date": "2027-01-09",
-      "city": "Chennai",
-      "venue": "Taj Coromandel: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/ctma-busniess-conclave-bizcon27/3900031279637812"
-    },
-    {
       "name": "Gemini Audio Hack",
       "date": "2027-01-10",
       "city": "Bengaluru",
@@ -881,15 +890,6 @@
       "source_url": "https://allevents.in/mumbai/rang-classical-roots-modern-colours/3900030974964448"
     },
     {
-      "name": "Boogie Wonder Band X Neighbourhood Winter Festival, West Bandra  Mumbai, INDIA",
-      "date": "2027-01-10",
-      "city": "Mumbai",
-      "venue": "Land's End, Bandra",
-      "cat": "festival",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/boogie-wonder-band-x-neighbourhood-winter-festival-west-bandra-mumbai-india/200031323080450"
-    },
-    {
       "name": "Don't Give Your Best by Rahul Subramanian",
       "date": "2027-01-10",
       "city": "Mumbai",
@@ -908,6 +908,15 @@
       "source_url": "https://allevents.in/mumbai/fats-thearts-shikhandi/3900031291555926"
     },
     {
+      "name": "Boogie Wonder Band X Neighbourhood Winter Festival, West Bandra  Mumbai, INDIA",
+      "date": "2027-01-10",
+      "city": "Mumbai",
+      "venue": "Land's End, Bandra",
+      "cat": "festival",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/boogie-wonder-band-x-neighbourhood-winter-festival-west-bandra-mumbai-india/200031323080450"
+    },
+    {
       "name": "Sankranti Special Pot Painting with Puppies at Studio Myraa",
       "date": "2027-01-10",
       "city": "Hyderabad",
@@ -915,6 +924,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/sankranti-special-pot-painting-with-puppies-at-studio-myraa/4100031402340557"
+    },
+    {
+      "name": "Hits of Ilayaraja &amp; A R Rahman",
+      "date": "2027-01-10",
+      "city": "Chennai",
+      "venue": "Raja Annamalai Mandram: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/hits-of-ilayaraja-and-a-r-rahman/3900031260412434"
     },
     {
       "name": "BEEDI Ft. Munawar Faruqui",
@@ -926,13 +944,13 @@
       "source_url": "https://allevents.in/chennai/beedi-ft-munawar-faruqui/3900030732845924"
     },
     {
-      "name": "Hits of Ilayaraja &amp; A R Rahman",
+      "name": "RAGASYAM PARAMA RAGASYAM",
       "date": "2027-01-10",
       "city": "Chennai",
-      "venue": "Raja Annamalai Mandram: Chennai",
+      "venue": "Dr MGR Janaki College Auditorium. A/c Satya Studio",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/hits-of-ilayaraja-and-a-r-rahman/3900031260412434"
+      "source_url": "https://allevents.in/chennai/ragasyam-parama-ragasyam/3900031412377009"
     },
     {
       "name": "SWAR SE SEVA",
@@ -987,6 +1005,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/rise-without-burning-out-kamini-ramani-edge-masterclass-mumbai-13-jan/4700031330740156"
+    },
+    {
+      "name": "Animal - Marathi Play",
+      "date": "2027-01-14",
+      "city": "Mumbai",
+      "venue": "Shree Shivaji Mandir: Dadar",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/animal-marathi-play/3900031407072346"
     },
     {
       "name": "HARINIE JEEVITHA presents VARADARAJAM UPASMAHE BHA",
@@ -1070,15 +1097,6 @@
       "source_url": "https://allevents.in/mumbai/mahesh-kale-live-in-mumbai/3900031418228006"
     },
     {
-      "name": "Small Business AI Builder Event | Mumbai",
-      "date": "2027-01-16",
-      "city": "Mumbai",
-      "venue": "JW Marriott Mumbai Juhu",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/small-business-ai-builder-event-mumbai/4700031390263439"
-    },
-    {
       "name": "Usha Mangeshkar's Live Concert of Maharashtra Tour",
       "date": "2027-01-16",
       "city": "Mumbai",
@@ -1086,6 +1104,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/usha-mangeshkars-live-concert-of-maharashtra-tour/3900031192402959"
+    },
+    {
+      "name": "Small Business AI Builder Event | Mumbai",
+      "date": "2027-01-16",
+      "city": "Mumbai",
+      "venue": "JW Marriott Mumbai Juhu",
+      "cat": "corporate",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/small-business-ai-builder-event-mumbai/4700031390263439"
     },
     {
       "name": "SCC Picnic Cinema - Jab We Met",
@@ -1113,15 +1140,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/sandeep-narayans-special-concert/3900031247219600"
-    },
-    {
-      "name": "CUDDALORE SJ JANANIY BAND presents ETERNAL FUSION",
-      "date": "2027-01-16",
-      "city": "Chennai",
-      "venue": "Bharat Kalachar: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/cuddalore-sj-jananiy-band-presents-eternal-fusion/3900030999248156"
     },
     {
       "name": "SIVASREE TEJASVI SURYA - DEVOTIONAL BHAJANS",
@@ -1169,15 +1187,6 @@
       "source_url": "https://allevents.in/mumbai/mumbai-city-fc-vs-northeast-united-fc/3900031183000937"
     },
     {
-      "name": "Grammy-Winning String Duo ARKAI",
-      "date": "2027-01-17",
-      "city": "Mumbai",
-      "venue": "The Studio Theatre, NMACC",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/grammy-winning-string-duo-arkai/3900031311394148"
-    },
-    {
       "name": "The Philosophy of Resonance",
       "date": "2027-01-17",
       "city": "Mumbai",
@@ -1185,6 +1194,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/the-philosophy-of-resonance/4100030702022443"
+    },
+    {
+      "name": "Grammy-Winning String Duo ARKAI",
+      "date": "2027-01-17",
+      "city": "Mumbai",
+      "venue": "The Studio Theatre, NMACC",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/grammy-winning-string-duo-arkai/3900031311394148"
     },
     {
       "name": "Ekiyam by Aishwarya Balasubramanian &amp;Bharat Sundar",
@@ -1214,13 +1232,13 @@
       "source_url": "https://allevents.in/chennai/nandagovindam-bhajans/3900031260416513"
     },
     {
-      "name": "Online Safety Conference, Chennai Edition 2027",
-      "date": "2027-01-18",
+      "name": "ADVAIT 9.0 - South INDIA Mega Apparel Trade Fair",
+      "date": "2027-01-19",
       "city": "Chennai",
-      "venue": "Chennai",
+      "venue": "EVP Convention Centre, Chennai, India",
       "cat": "concert",
       "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/online-safety-conference-chennai-edition-2027/4700031227075648"
+      "source_url": "https://allevents.in/chennai/advait-90-south-india-mega-apparel-trade-fair-tickets/80002113724140"
     },
     {
       "name": "Digital Manufacturing",
@@ -1241,6 +1259,15 @@
       "source_url": "https://allevents.in/bengaluru/imtex/3700030937290555"
     },
     {
+      "name": "AI GRCS Summit India \u00b7 2027",
+      "date": "2027-01-21",
+      "city": "Mumbai",
+      "venue": "Radisson Blu Mumbai International Airport",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/mumbai/ai-grcs-summit-india-\u00b7-2027-tickets/80004220970499"
+    },
+    {
       "name": "Citi NCPA Aadi Anant: Baithak to Bollywood",
       "date": "2027-01-22",
       "city": "Mumbai",
@@ -1257,15 +1284,6 @@
       "cat": "theatre",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/the-primetime-theatre-co-dance-like-a-man/3900031263300544"
-    },
-    {
-      "name": "EAW Global Aqua Expo 2027",
-      "date": "2027-01-22",
-      "city": "Hyderabad",
-      "venue": "hitex",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/hyderabad/eaw-global-aqua-expo-2027/100001999669060991"
     },
     {
       "name": "Akaash Singh: Generational Triumph Tour",
@@ -1302,6 +1320,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/lollapalooza-india-2027/3900030663530101"
+    },
+    {
+      "name": "THAMIL OSAI",
+      "date": "2027-01-23",
+      "city": "Chennai",
+      "venue": "Image Auditorium: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/thamil-osai/3900031419566955"
     },
     {
       "name": "Swati Sachdeva Live",
@@ -1376,6 +1403,15 @@
       "source_url": "https://allevents.in/mumbai/spectrum-dance-festival-day-1/3900031406722815"
     },
     {
+      "name": "Thillalangadi Mohanambal",
+      "date": "2027-01-26",
+      "city": "Chennai",
+      "venue": "YGP Auditorium: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/thillalangadi-mohanambal/3900031412391550"
+    },
+    {
       "name": "Gorillaz The Mountain Tour 2027",
       "date": "2027-01-27",
       "city": "Mumbai",
@@ -1383,15 +1419,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/gorillaz-the-mountain-tour-2027/4100029937057133"
-    },
-    {
-      "name": "Padharo Mhare Des",
-      "date": "2027-01-28",
-      "city": "Mumbai",
-      "venue": "Jamshed Bhabha Theatre: NCPA.",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/mumbai/padharo-mhare-des/3900031404623805"
     },
     {
       "name": "Foo Fighters India Tour 2027 - Bengaluru",
@@ -1403,15 +1430,6 @@
       "source_url": "https://allevents.in/bangalore/foo-fighters-india-tour-2027-bengaluru/3900030261468316"
     },
     {
-      "name": "Sampradaya From Myth to Modernity",
-      "date": "2027-01-30",
-      "city": "Chennai",
-      "venue": "Narada Gana Sabha Auditorium: Chennai",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/sampradaya-from-myth-to-modernity/3900031262603704"
-    },
-    {
       "name": "CTMA's Bum Baa Diga Diga: Vedan's Live &amp; Food Fest",
       "date": "2027-01-30",
       "city": "Chennai",
@@ -1419,15 +1437,6 @@
       "cat": "festival",
       "source": "allevents.in",
       "source_url": "https://allevents.in/chennai/ctmas-bum-baa-diga-diga-vedans-live-and-food-fest/3900031330102710"
-    },
-    {
-      "name": "Global Business Conclave 2027 Chennai",
-      "date": "2027-01-30",
-      "city": "Chennai",
-      "venue": "Taj Coromandel: Chennai",
-      "cat": "corporate",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/global-business-conclave-2027-chennai/3900030857927931"
     },
     {
       "name": "The Pretty Reckless, Die Spitz, Mali, Foo Fighters in Mumbai",
@@ -1448,6 +1457,15 @@
       "source_url": "https://allevents.in/hyderabad/dhumrapaan-hyderabad-theatre-festival/3900031238673500"
     },
     {
+      "name": "Restaurant Awards 2027 - Telangana &amp; Andhra Pradesh Edition",
+      "date": "2027-02-01",
+      "city": "Hyderabad",
+      "venue": "Hotel The Trident, Hyderabad",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/hyderabad/restaurant-awards-2027-telangana-and-andhra-pradesh-edition/200031373754825"
+    },
+    {
       "name": "World of Hospitality Expo 2027",
       "date": "2027-02-02",
       "city": "Mumbai",
@@ -1455,6 +1473,15 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/mumbai/world-of-hospitality-expo-2027/200031366722508"
+    },
+    {
+      "name": "Not this again By Kanan Gill",
+      "date": "2027-02-05",
+      "city": "Chennai",
+      "venue": "The Music Academy: Chennai",
+      "cat": "concert",
+      "source": "allevents.in",
+      "source_url": "https://allevents.in/chennai/not-this-again-by-kanan-gill/3900031141106824"
     },
     {
       "name": "Naanum Foodie Dhaan by Praveen Kumar",
@@ -1473,15 +1500,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/not-this-again-by-kanan-gill/3900031141107136"
-    },
-    {
-      "name": "Renewable Energy Expo - Chennai",
-      "date": "2027-02-10",
-      "city": "Chennai",
-      "venue": "Chennai Trade Centre",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/renewable-energy-expo-chennai/3700031038420859"
     },
     {
       "name": "Route 143 - ANUV JAIN",
@@ -1518,15 +1536,6 @@
       "cat": "concert",
       "source": "allevents.in",
       "source_url": "https://allevents.in/hyderabad/sunburn-arena-ft-martin-garrix-hyderabad/200031074210019"
-    },
-    {
-      "name": "Shreya Ghoshal - The Unstoppable India Tour",
-      "date": "2027-03-20",
-      "city": "Chennai",
-      "venue": "YMCA College Of Physical Education\n",
-      "cat": "concert",
-      "source": "allevents.in",
-      "source_url": "https://allevents.in/chennai/shreya-ghoshal-the-unstoppable-india-tour/4100030762608717"
     },
     {
       "name": "THE WEEKND NIGHT - CHENNAI",
